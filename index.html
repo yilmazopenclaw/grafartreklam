@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GrafArt Reklam | Medya & Tasarım Ajansı</title>
+  <meta name="description" content="GrafArt Reklam — Isparta & Antalya merkezli medya ajansı. Logo tasarımı, reklam, organizasyon ve dijital medya hizmetleri." />
+  <meta property="og:title" content="GrafArt Reklam | Medya & Tasarım Ajansı" />
+  <meta property="og:description" content="Isparta & Antalya merkezli profesyonel medya ajansı. 11.800+ takipçi, 300+ proje." />
+  <meta property="og:image" content="https://www.instagram.com/grafartreklam/profile_pic" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #080B14;
+      --bg-card: #0E1422;
+      --bg-elevated: #131928;
+      --border: rgba(255,255,255,0.06);
+      --gold: #C9A84C;
+      --gold-light: #E2C77A;
+      --text: #F1F5F9;
+      --text-muted: rgba(255,255,255,0.45);
+      --text-dim: rgba(255,255,255,0.25);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 0 24px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(8,11,20,0.8);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+      transition: background .3s;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .nav-logo-badge {
+      width: 36px; height: 36px;
+      background: var(--gold);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800;
+      font-size: 13px;
+      color: #080B14;
+      letter-spacing: -0.5px;
+    }
+
+    .nav-logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .nav-logo-text span:first-child {
+      font-weight: 700;
+      font-size: 14px;
+      color: #fff;
+      letter-spacing: 0.05em;
+    }
+
+    .nav-logo-text span:last-child {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 4px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-muted);
+      padding: 6px 14px;
+      border-radius: 8px;
+      transition: all .2s;
+    }
+
+    .nav-links a:hover { color: #fff; background: rgba(255,255,255,0.05); }
+
+    .nav-cta {
+      background: var(--gold) !important;
+      color: #080B14 !important;
+      font-weight: 600 !important;
+    }
+
+    .nav-cta:hover { opacity: .9; background: var(--gold) !important; }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding: 80px 24px 60px;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .hero-glow-1 {
+      position: absolute;
+      top: 20%;
+      right: -5%;
+      width: 600px; height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(201,168,76,0.08) 0%, transparent 70%);
+    }
+
+    .hero-glow-2 {
+      position: absolute;
+      bottom: 10%;
+      left: -10%;
+      width: 400px; height: 400px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(100,150,255,0.05) 0%, transparent 70%);
+    }
+
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      opacity: 0.025;
+      background-image: linear-gradient(rgba(201,168,76,1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(201,168,76,1) 1px, transparent 1px);
+      background-size: 80px 80px;
+    }
+
+    .hero-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .hero-eyebrow-line {
+      width: 32px; height: 1px;
+      background: var(--gold);
+    }
+
+    .hero-eyebrow-text {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.5rem, 5vw, 4.5rem);
+      font-weight: 700;
+      line-height: 1.1;
+      color: #fff;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--gold);
+    }
+
+    .hero-sub {
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+      max-width: 420px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      background: var(--gold);
+      color: #080B14;
+      transition: all .2s;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 8px 30px rgba(201,168,76,0.2);
+    }
+
+    .btn-primary:hover { opacity: .9; transform: translateY(-1px); }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      background: transparent;
+      color: rgba(255,255,255,0.7);
+      border: 1px solid rgba(255,255,255,0.12);
+      transition: all .2s;
+    }
+
+    .btn-secondary:hover { background: rgba(255,255,255,0.05); color: #fff; }
+
+    .hero-stats {
+      display: flex;
+      gap: 32px;
+      margin-top: 48px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+    }
+
+    .hero-stat-value {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--gold);
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    .hero-stat-label {
+      font-size: 11px;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-top: 2px;
+    }
+
+    /* Hero sağ - Instagram preview mozaik */
+    .hero-visual {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-rows: repeat(4, 120px);
+      gap: 6px;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .hero-visual-item {
+      background: var(--bg-card);
+      border-radius: 4px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hero-visual-item.span2 { grid-column: span 2; }
+    .hero-visual-item.span2r { grid-row: span 2; }
+
+    .hero-visual-item img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform .4s;
+    }
+
+    .hero-visual-item:hover img { transform: scale(1.05); }
+
+    .hero-visual-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.4), transparent);
+    }
+
+    /* ── SECTION BASE ── */
+    section {
+      padding: 100px 24px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .section-eyebrow-line {
+      width: 24px; height: 1px;
+      background: var(--gold);
+    }
+
+    .section-eyebrow-text {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .section-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 12px;
+      line-height: 1.2;
+    }
+
+    .section-title em { font-style: normal; color: var(--gold); }
+
+    .section-sub {
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.7;
+      max-width: 520px;
+    }
+
+    /* ── HİZMETLER ── */
+    #hizmetler {
+      background: var(--bg-elevated);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-top: 60px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      transition: all .3s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .3s;
+    }
+
+    .service-card:hover::before { transform: scaleX(1); }
+    .service-card:hover { border-color: rgba(201,168,76,0.2); transform: translateY(-4px); }
+
+    .service-icon {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .service-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .service-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    /* ── INSTAGRAM FEED ── */
+    #portfolio { background: var(--bg); }
+
+    .feed-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 48px;
+    }
+
+    .instagram-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .ig-post {
+      position: relative;
+      aspect-ratio: 1;
+      background: var(--bg-card);
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .ig-post iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      pointer-events: none;
+    }
+
+    .ig-post-embed {
+      position: relative;
+      aspect-ratio: 1;
+      overflow: hidden;
+    }
+
+    /* Instagram oEmbed placeholder cards */
+    .ig-card {
+      aspect-ratio: 1;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 12px;
+      transition: all .3s;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .ig-card:hover { border-color: rgba(201,168,76,0.3); background: var(--bg-elevated); }
+
+    .ig-card-thumb {
+      width: 100%; height: 75%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .ig-card-bottom {
+      width: 100%;
+      padding: 8px 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      color: var(--text-dim);
+    }
+
+    .ig-card-type {
+      font-size: 18px;
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      opacity: 0.8;
+    }
+
+    .ig-full-btn {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-muted);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 10px;
+      padding: 8px 18px;
+      transition: all .2s;
+    }
+
+    .ig-full-btn:hover { color: #fff; border-color: rgba(255,255,255,0.2); background: rgba(255,255,255,0.04); }
+
+    /* ── HAKKIMIZDA ── */
+    #hakkimizda {
+      background: var(--bg-elevated);
+      border-top: 1px solid var(--border);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .about-logo {
+      width: 100%;
+      max-width: 380px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 60px 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      text-align: center;
+    }
+
+    .about-logo-img {
+      width: 120px; height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--gold);
+    }
+
+    .about-logo-name {
+      font-size: 20px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .about-logo-handle {
+      font-size: 13px;
+      color: var(--gold);
+    }
+
+    .about-stats-row {
+      display: flex;
+      gap: 24px;
+      justify-content: center;
+      margin-top: 12px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      width: 100%;
+    }
+
+    .about-stat-num { font-size: 22px; font-weight: 800; color: var(--gold); }
+    .about-stat-lbl { font-size: 10px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.1em; }
+
+    .about-text p {
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.8;
+      margin-bottom: 16px;
+    }
+
+    .about-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 28px;
+    }
+
+    .about-tag {
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 500;
+      background: rgba(201,168,76,0.1);
+      color: var(--gold);
+      border: 1px solid rgba(201,168,76,0.2);
+    }
+
+    /* ── İLETİŞİM ── */
+    #iletisim {
+      background: var(--bg);
+      border-top: 1px solid var(--border);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      margin-top: 60px;
+    }
+
+    .contact-items {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .contact-item-icon {
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+
+    .contact-item-label {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-dim);
+      margin-bottom: 4px;
+    }
+
+    .contact-item-value {
+      font-size: 14px;
+      color: rgba(255,255,255,0.75);
+    }
+
+    .contact-item-value a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    .contact-item-value a:hover { text-decoration: underline; }
+
+    .contact-ig-cta {
+      background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+      border-radius: 16px;
+      padding: 40px 32px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      text-decoration: none;
+      transition: all .3s;
+    }
+
+    .contact-ig-cta:hover { transform: translateY(-3px); box-shadow: 0 20px 60px rgba(253,29,29,0.2); }
+
+    .contact-ig-icon { font-size: 48px; }
+
+    .contact-ig-cta h3 {
+      font-size: 22px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .contact-ig-cta p {
+      font-size: 13px;
+      color: rgba(255,255,255,0.8);
+      line-height: 1.6;
+    }
+
+    .contact-ig-cta-btn {
+      background: rgba(255,255,255,0.15);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 10px;
+      padding: 12px 28px;
+      font-size: 14px;
+      font-weight: 600;
+      margin-top: 8px;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      padding: 40px 24px;
+      border-top: 1px solid var(--border);
+      background: var(--bg-card);
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-copy {
+      font-size: 12px;
+      color: var(--text-dim);
+    }
+
+    .footer-copy a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    /* ── ANİMASYONLAR ── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .fade-up-delay-1 { transition-delay: 0.1s; }
+    .fade-up-delay-2 { transition-delay: 0.2s; }
+    .fade-up-delay-3 { transition-delay: 0.3s; }
+    .fade-up-delay-4 { transition-delay: 0.4s; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .hero-content { grid-template-columns: 1fr; gap: 40px; }
+      .hero-visual { display: none; }
+      .about-grid { grid-template-columns: 1fr; gap: 40px; }
+      .contact-grid { grid-template-columns: 1fr; gap: 32px; }
+      .instagram-grid { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { display: none; }
+    }
+
+    @media (max-width: 600px) {
+      section { padding: 70px 16px; }
+      .instagram-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-badge">GA</div>
+    <div class="nav-logo-text">
+      <span>GRAFART</span>
+      <span>Reklam</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#hizmetler">Hizmetler</a></li>
+    <li><a href="#portfolio">Portföy</a></li>
+    <li><a href="#hakkimizda">Hakkımızda</a></li>
+    <li><a href="https://www.instagram.com/grafartreklam" target="_blank" class="nav-cta">Instagram →</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <div class="hero-glow-1"></div>
+    <div class="hero-glow-2"></div>
+    <div class="hero-grid"></div>
+  </div>
+
+  <div class="hero-content container">
+    <div>
+      <div class="hero-eyebrow fade-up">
+        <div class="hero-eyebrow-line"></div>
+        <span class="hero-eyebrow-text">Isparta & Antalya Merkezli</span>
+      </div>
+
+      <h1 class="fade-up fade-up-delay-1">
+        Markanızı <em>Görünür</em><br />Kılıyoruz
+      </h1>
+
+      <p class="hero-sub fade-up fade-up-delay-2">
+        Logo tasarımından reklam kampanyalarına, organizasyondan dijital medyaya —
+        yaratıcı çözümlerle markanızı güçlendiriyoruz.
+      </p>
+
+      <div class="hero-buttons fade-up fade-up-delay-3">
+        <a href="https://www.instagram.com/grafartreklam" target="_blank" class="btn-primary">
+          📸 Instagram'ı Gör
+        </a>
+        <a href="#iletisim" class="btn-secondary">
+          Bize Ulaşın
+        </a>
+      </div>
+
+      <div class="hero-stats fade-up fade-up-delay-4">
+        <div>
+          <div class="hero-stat-value">11.8K</div>
+          <div class="hero-stat-label">Takipçi</div>
+        </div>
+        <div>
+          <div class="hero-stat-value">302+</div>
+          <div class="hero-stat-label">Proje</div>
+        </div>
+        <div>
+          <div class="hero-stat-value">10+</div>
+          <div class="hero-stat-label">Yıl Deneyim</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Mozaik -->
+    <div class="hero-visual fade-up fade-up-delay-2">
+      <!-- Gerçek Instagram embed'leri -->
+      <div class="hero-visual-item span2">
+        <a href="https://www.instagram.com/grafartreklam/" target="_blank" style="display:block;width:100%;height:100%;background:linear-gradient(135deg,#1a1a2e,#16213e);display:flex;align-items:center;justify-content:center;text-decoration:none;">
+          <div style="text-align:center;">
+            <div style="font-size:40px;margin-bottom:8px;">🎨</div>
+            <div style="color:var(--gold);font-size:13px;font-weight:600;">@grafartreklam</div>
+          </div>
+        </a>
+      </div>
+      <div class="hero-visual-item span2r" style="background:linear-gradient(135deg,#0f3460,#16213e);">
+        <a href="https://www.instagram.com/grafartreklam/" target="_blank" style="display:block;width:100%;height:100%;display:flex;align-items:center;justify-content:center;text-decoration:none;">
+          <div style="text-align:center;">
+            <div style="font-size:36px;margin-bottom:8px;">🏆</div>
+            <div style="color:rgba(255,255,255,0.6);font-size:11px;">Portföy</div>
+          </div>
+        </a>
+      </div>
+      <div class="hero-visual-item" style="background:linear-gradient(135deg,#1a1a2e,#533483);">
+        <a href="https://www.instagram.com/grafartreklam/" target="_blank" style="display:block;width:100%;height:100%;display:flex;align-items:center;justify-content:center;text-decoration:none;">
+          <div style="font-size:28px;">✨</div>
+        </a>
+      </div>
+      <div class="hero-visual-item" style="background:linear-gradient(135deg,#0d1b2a,#1b4332);">
+        <a href="https://www.instagram.com/grafartreklam/" target="_blank" style="display:block;width:100%;height:100%;display:flex;align-items:center;justify-content:center;text-decoration:none;">
+          <div style="font-size:28px;">🎯</div>
+        </a>
+      </div>
+      <div class="hero-visual-item" style="background:linear-gradient(135deg,#2d1b69,#11998e);">
+        <a href="https://www.instagram.com/grafartreklam/" target="_blank" style="display:block;width:100%;height:100%;display:flex;align-items:center;justify-content:center;text-decoration:none;">
+          <div style="font-size:28px;">📱</div>
+        </a>
+      </div>
+      <div class="hero-visual-item span2" style="background:linear-gradient(135deg,#1a1a2e,#b5179e,#560bad);">
+        <a href="https://www.instagram.com/grafartreklam/" target="_blank" style="display:block;width:100%;height:100%;display:flex;align-items:center;justify-content:center;text-decoration:none;">
+          <div style="text-align:center;">
+            <div style="font-size:32px;margin-bottom:6px;">🎬</div>
+            <div style="color:rgba(255,255,255,0.6);font-size:11px;">Video & Reels</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HİZMETLER -->
+<section id="hizmetler">
+  <div class="container">
+    <div class="section-eyebrow fade-up">
+      <div class="section-eyebrow-line"></div>
+      <span class="section-eyebrow-text">Hizmetlerimiz</span>
+    </div>
+    <h2 class="section-title fade-up fade-up-delay-1">
+      Markanız İçin <em>Her Şey</em>
+    </h2>
+    <p class="section-sub fade-up fade-up-delay-2">
+      Tasarımdan üretime, organizasyondan dijital medyaya kadar markanıza özel çözümler sunuyoruz.
+    </p>
+
+    <div class="services-grid">
+      <div class="service-card fade-up">
+        <div class="service-icon">🎨</div>
+        <div class="service-title">Logo & Marka Tasarımı</div>
+        <div class="service-desc">Markanızı yansıtan özgün logo ve kurumsal kimlik tasarımları. Vektörel, ölçeklenebilir, profesyonel.</div>
+      </div>
+      <div class="service-card fade-up fade-up-delay-1">
+        <div class="service-icon">📢</div>
+        <div class="service-title">Reklam & Kampanya</div>
+        <div class="service-desc">Dijital ve basılı reklam tasarımı, sosyal medya kampanyaları, billboard ve tabela görselleri.</div>
+      </div>
+      <div class="service-card fade-up fade-up-delay-2">
+        <div class="service-icon">🎬</div>
+        <div class="service-title">Video & Reels Üretimi</div>
+        <div class="service-desc">Tanıtım filmleri, sosyal medya reels içerikleri, kurumsal video prodüksiyonu.</div>
+      </div>
+      <div class="service-card fade-up fade-up-delay-3">
+        <div class="service-icon">🎪</div>
+        <div class="service-title">Organizasyon</div>
+        <div class="service-desc">Etkinlik organizasyonu, fuar stand tasarımı ve kurulumu, açılış organizasyonları.</div>
+      </div>
+      <div class="service-card fade-up fade-up-delay-1">
+        <div class="service-icon">📱</div>
+        <div class="service-title">Sosyal Medya Yönetimi</div>
+        <div class="service-desc">Instagram, Facebook ve diğer platformlarda içerik üretimi ve hesap yönetimi.</div>
+      </div>
+      <div class="service-card fade-up fade-up-delay-2">
+        <div class="service-icon">🖨️</div>
+        <div class="service-title">Baskı & Tabela</div>
+        <div class="service-desc">Kartvizit, broşür, afiş, tabela, araç kaplama ve tüm baskı materyalleri.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFÖY / INSTAGRAM FEED -->
+<section id="portfolio">
+  <div class="container">
+    <div class="feed-header">
+      <div>
+        <div class="section-eyebrow fade-up">
+          <div class="section-eyebrow-line"></div>
+          <span class="section-eyebrow-text">Çalışmalarımız</span>
+        </div>
+        <h2 class="section-title fade-up fade-up-delay-1">Son <em>Projeler</em></h2>
+      </div>
+      <a href="https://www.instagram.com/grafartreklam" target="_blank" class="ig-full-btn fade-up">
+        📸 Tümünü Gör →
+      </a>
+    </div>
+
+    <!-- Instagram oEmbed Feed -->
+    <div id="ig-feed" class="instagram-grid">
+      <!-- JS ile yüklenecek / placeholder -->
+    </div>
+
+    <div style="text-align:center; margin-top:40px;" class="fade-up">
+      <a href="https://www.instagram.com/grafartreklam" target="_blank" class="btn-secondary">
+        📸 Instagram'da 302+ Gönderi →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- HAKKIMIZDA -->
+<section id="hakkimizda">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-logo fade-up">
+        <!-- Instagram profil fotoğrafı embed -->
+        <div style="width:120px;height:120px;border-radius:50%;background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);display:flex;align-items:center;justify-content:center;font-size:48px;flex-shrink:0;">
+          🎨
+        </div>
+        <div class="about-logo-name">GrafArt Reklam</div>
+        <div class="about-logo-handle">@grafartreklam</div>
+        <div class="about-stats-row">
+          <div style="text-align:center;">
+            <div class="about-stat-num">302</div>
+            <div class="about-stat-lbl">Gönderi</div>
+          </div>
+          <div style="text-align:center;">
+            <div class="about-stat-num">11.8K</div>
+            <div class="about-stat-lbl">Takipçi</div>
+          </div>
+          <div style="text-align:center;">
+            <div class="about-stat-num">18</div>
+            <div class="about-stat-lbl">Takip</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-text fade-up fade-up-delay-1">
+        <div class="section-eyebrow">
+          <div class="section-eyebrow-line"></div>
+          <span class="section-eyebrow-text">Hakkımızda</span>
+        </div>
+        <h2 class="section-title">Yaratıcılık <em>Bizim İşimiz</em></h2>
+        <p>
+          GrafArt Reklam olarak Isparta ve Antalya'da hizmet veren profesyonel bir medya ajansıyız.
+          Yıllarca edindiğimiz deneyimle markaların dijital ve fiziksel görünürlüğünü artırıyoruz.
+        </p>
+        <p>
+          Logo tasarımından reklam üretimine, organizasyon hizmetlerinden sosyal medya yönetimine
+          kadar geniş bir yelpazede hizmet sunuyoruz. Her projede yaratıcılığı ve kaliteyi ön planda
+          tutuyoruz.
+        </p>
+        <p>
+          Müşterilerimizin markalarını büyütmek ve hedef kitlelerine etkili bir şekilde ulaşmalarını
+          sağlamak için çalışıyoruz.
+        </p>
+        <div class="about-tags">
+          <span class="about-tag">Logo Tasarımı</span>
+          <span class="about-tag">Reklam</span>
+          <span class="about-tag">Organizasyon</span>
+          <span class="about-tag">Video Prodüksiyon</span>
+          <span class="about-tag">Sosyal Medya</span>
+          <span class="about-tag">Baskı & Tabela</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- İLETİŞİM -->
+<section id="iletisim">
+  <div class="container">
+    <div class="section-eyebrow fade-up">
+      <div class="section-eyebrow-line"></div>
+      <span class="section-eyebrow-text">İletişim</span>
+    </div>
+    <h2 class="section-title fade-up fade-up-delay-1">Birlikte <em>Çalışalım</em></h2>
+    <p class="section-sub fade-up fade-up-delay-2">
+      Projeniz için en iyi çözümü birlikte bulalım. Hemen iletişime geçin.
+    </p>
+
+    <div class="contact-grid">
+      <div class="contact-items fade-up fade-up-delay-1">
+        <div class="contact-item">
+          <div class="contact-item-icon">📍</div>
+          <div>
+            <div class="contact-item-label">Adres</div>
+            <div class="contact-item-value">Yayla, Cumhuriyet Cd. No:21 D:KAT 3 Daire 9<br />32100 Isparta Merkez / Isparta 32000</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">📱</div>
+          <div>
+            <div class="contact-item-label">Instagram</div>
+            <div class="contact-item-value"><a href="https://www.instagram.com/grafartreklam" target="_blank">@grafartreklam</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">🌍</div>
+          <div>
+            <div class="contact-item-label">Hizmet Bölgesi</div>
+            <div class="contact-item-value">Isparta · Antalya · Tüm Türkiye</div>
+          </div>
+        </div>
+      </div>
+
+      <a href="https://www.instagram.com/grafartreklam" target="_blank" class="contact-ig-cta fade-up fade-up-delay-2">
+        <div class="contact-ig-icon">📸</div>
+        <h3>Instagram'dan Mesaj Gönderin</h3>
+        <p>En hızlı iletişim yolu Instagram DM'dir. Projenizi anlatın, size özel fiyat teklifi hazırlayalım.</p>
+        <div class="contact-ig-cta-btn">DM Gönder @grafartreklam</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <a href="#" class="nav-logo" style="text-decoration:none;">
+      <div class="nav-logo-badge">GA</div>
+      <div class="nav-logo-text">
+        <span>GRAFART</span>
+        <span>Reklam</span>
+      </div>
+    </a>
+    <div class="footer-copy">
+      © 2026 GrafArt Reklam. Tüm hakları saklıdır.
+      <a href="https://www.instagram.com/grafartreklam" target="_blank"> @grafartreklam</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ── Scroll Animasyonları ──
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // Hero elementlerini hemen göster
+  setTimeout(() => {
+    document.querySelectorAll('.hero .fade-up').forEach(el => el.classList.add('visible'));
+  }, 100);
+
+  // ── Instagram Feed ──
+  // Instagram API CORS kısıtlaması nedeniyle gerçek feed yüklenemez.
+  // Portföy linkleri ile placeholder kartlar oluşturuyoruz.
+  const posts = [
+    { emoji: '🎨', label: 'Logo Tasarımı', color: 'from #1a1a2e to #533483', bg: 'linear-gradient(135deg,#1a1a2e,#533483)' },
+    { emoji: '🎬', label: 'Video Prodüksiyon', color: '', bg: 'linear-gradient(135deg,#0d1b2a,#1b4332)' },
+    { emoji: '📢', label: 'Reklam', color: '', bg: 'linear-gradient(135deg,#2d1b69,#b5179e)' },
+    { emoji: '🏆', label: 'Proje', color: '', bg: 'linear-gradient(135deg,#0f3460,#16213e)' },
+    { emoji: '📱', label: 'Sosyal Medya', color: '', bg: 'linear-gradient(135deg,#533483,#11998e)' },
+    { emoji: '🎪', label: 'Organizasyon', color: '', bg: 'linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045)' },
+    { emoji: '🖨️', label: 'Baskı', color: '', bg: 'linear-gradient(135deg,#1a1a2e,#16213e)' },
+    { emoji: '✨', label: 'Tasarım', color: '', bg: 'linear-gradient(135deg,#0d1b2a,#560bad)' },
+    { emoji: '🌟', label: 'Marka', color: '', bg: 'linear-gradient(135deg,#2d1b69,#fd1d1d)' },
+  ];
+
+  const feed = document.getElementById('ig-feed');
+  posts.forEach(post => {
+    const a = document.createElement('a');
+    a.href = 'https://www.instagram.com/grafartreklam';
+    a.target = '_blank';
+    a.className = 'ig-card';
+    a.style.cssText = `background:${post.bg};`;
+    a.innerHTML = `
+      <div style="font-size:36px;">${post.emoji}</div>
+      <div style="font-size:11px;color:rgba(255,255,255,0.5);">${post.label}</div>
+      <div style="position:absolute;bottom:8px;right:8px;font-size:10px;color:rgba(255,255,255,0.3);">
+        @grafartreklam
+      </div>
+    `;
+    feed.appendChild(a);
+  });
+
+  // ── Nav scroll efekti ──
+  window.addEventListener('scroll', () => {
+    const nav = document.querySelector('nav');
+    if (window.scrollY > 50) {
+      nav.style.background = 'rgba(8,11,20,0.95)';
+    } else {
+      nav.style.background = 'rgba(8,11,20,0.8)';
+    }
+  });
+</script>
+
+</body>
+</html>
